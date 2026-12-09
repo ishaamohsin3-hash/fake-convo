@@ -1,0 +1,191 @@
+<html>
+<head><
+<title>Fake Texting Converation</title>
+<style>
+body{
+    background-color: 
+ #green;
+     font-family:Arial;
+	 margin:0;
+ }
+ header{
+     background-color:
+#252525;
+     color:white;
+	 text-align:center;
+	 padding:20px
+}
+.chat box{z
+     background-color:white;
+	 width:350px;
+	 margin:30px auto;
+	 border-radius:15px;
+	 overflow:hidden;
+	 box-shadow: 0px 0px 10px
+gray;
+}
+.chat Header{
+      background-color:
+#green;
+     color:white;
+	 padding:15px;
+	 text-align:center;
+}
+.chat header img{
+    width:55px;
+	height:55px;
+	border-radius:50%;
+}
+.message{
+    padding:15px
+	height:350px;
+	background-color:
+#efeae2;
+}
+.received{
+     background-color:white;
+	 padding:10px;
+	 border-radius:10px;
+	 width:fit-content;
+	 margin:10px 0 10px autp;
+}
+.time{
+    font size: 10px;
+	color: gray;
+	text-align: right;
+}
+.input-area{
+    display:flex;
+	padding: 10px;
+	background-color:white;
+}
+input{
+     width:75%;
+	 padding:10px;
+	 border: 1px solid gray;
+	 border-radius:20px;
+}
+button{
+    background-color;
+#075e54;
+    color:white;
+	border:nonepadding:10px;
+	margin-left:5px;
+	border-radius:20px;
+}
+footer{
+    text-align:center;
+	padding:15px
+	color:gray;
+}
+</style>
+</head>
+<body>
+<header>
+
+<h1>Fake Texting Conversion</h1>
+
+<p>Create Your Own Fake Chat Experience</p>
+</header>
+
+<div class="chat-header">
+    <img src="https://img.magnific.com/free-photo/cute-text-messages-mobile-phone-screen-media-mix_53876-98453.jpg?semt=ais_hybrid&w=740&q=80
+	+++++++++++++++++++++++++++++++++++++++++++++++++++++">
+	
+	   <h3>Sarah</h3>
+	   <p>Online</p>
+ </div>
+       <!--Chat Message-->
+	   <div class="message">
+	     Hey! How are you?
+		 <div
+		 
+		 <div
+class="time">10:30 AM</div>
+       
+        </div>
+
+
+        <div class="sent">
+           Im good!What about you?
+         
+          <div
+class="time">10:31 AM</div>
+
+        </div>
+
+        <div class="received">
+       
+            Im doing great!
+
+                <div
+class="time">10:32 AM<div>
+
+        </div>
+
+        <div class="received">
+        What are you doing today?
+     
+        <div
+class="time">10:33 AM</div>
+        </div>
+
+        <div class="sent">
+            Nothing special,just relaxing.
+            <div
+class="time">10:34 AM</div>
+
+        </div>
+
+
+        <div class="sent">
+
+            What about you?
+
+             <div
+class="time">10:35 AM</div>
+
+        </div>
+
+        <div class="received">
+            Let,s go out today!
+    
+            <div
+class="time">10:36 AM</div>
+
+        </div>
+
+
+          <div class="sent">
+    
+            Sounds like a great idea!
+
+              <div
+class="time">10:37 AM</div>
+
+         </div>
+       </div>
+
+    <!--Message Input-->
+
+    ,div class="input-aea">
+
+           <input type="text"
+placeholder="type a message...">
+    
+          <button>Send</button>
+
+    </div>
+
+</div>
+<img height="2 00px" src="https://img.magnific.com/free-photo/cute-text-messages-mobile-phone-screen-media-mix_53876-98453.jpg?semt=ais_hybrid&w=740&q=80"
+
+<footer>
+
+<p>Fake Texting Conversation 2026</p>
+
+</footer>
+
+</body>
+
+</html>	
